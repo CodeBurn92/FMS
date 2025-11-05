@@ -1,0 +1,6 @@
+@FMS_SERVER_HostAddress = http://localhost:5046
+
+GET {{FMS_SERVER_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
