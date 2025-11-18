@@ -1,16 +1,30 @@
 ﻿@inherits LayoutComponentBase
-<div class="page">
-    <div class="sidebar">
+@using MudBlazor
+
+<MudLayout>
+
+    <MudAppBar Color="Color.Primary" Elevation="2">
+        <MudText Typo="Typo.h6" Class="ml-2">🔥FMS</MudText>
+        <MudSpacer />
+        <MudIconButton Icon="@Icons.Material.Filled.Notifications" Color="Color.Inherit" />
+        <MudAvatar Color="Color.Primary" Variant="Variant.Filled">
+            <MudIcon Color="Color.Secondary" Icon="@Icons.Custom.Brands.Gmail" Size="Size.Large" />
+        </MudAvatar>
+    </MudAppBar>
+
+    <MudDrawer Open="true" Variant="DrawerVariant.Mini">
         <NavMenu />
-    </div>
+    </MudDrawer>
 
-    <main>
-        <div class="top-row px-4">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
-        </div>
-
-        <article class="content px-4">
+    <MudMainContent>
+        <MudContainer MaxWidth="MaxWidth.False" Class="p-6">
             @Body
-        </article>
-    </main>
-</div>
+        </MudContainer>
+    </MudMainContent>
+
+    <MudFooter Class="bg-primary text-white text-center py-2">
+        © 2025 CodeBurn Technologies
+    </MudFooter>
+
+</MudLayout>
+<MudThemeProvider />
